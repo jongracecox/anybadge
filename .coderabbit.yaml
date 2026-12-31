@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# CodeRabbit reviews: https://docs.coderabbit.ai/reference/configuration
+# Anything not set here uses CodeRabbit's default.
+language: en-US
+reviews:
+  profile: chill
+  # Comment only: CodeRabbit never approves a pull request or requests changes.
+  auto_approvals:
+    enabled: false
+  # Generated files, not worth reviewing.
+  path_filters:
+    - "!examples/**/*.svg"
