@@ -20,6 +20,10 @@ Pull requests are the best way to propose changes to the codebase (I use
 5. Make sure your code lints (tbc)
 6. Issue that pull request!
 
+[CodeRabbit](https://docs.coderabbit.ai) reviews pull requests automatically, configured in `.coderabbit.yaml`.
+Its comments are advisory and don't block a merge. To ask for another review, comment `@coderabbitai review`
+on the pull request.
+
 ## Any contributions you make will be under the MIT Software License
 
 When you submit code changes, your submissions are understood to be under the same
